@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "754919342446",
+    "project_id": "ijob-clone-app-f57be",
+    "storage_bucket": "ijob-clone-app-f57be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754919342446:android:cac60e56621d9c807b417f",
+        "android_client_info": {
+          "package_name": "gulshear.ijob_clone_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBElLanqz0CkzCEZlrCypt8M1-dRvEZxr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754919342446:android:a18a460eb859174e7b417f",
+        "android_client_info": {
+          "package_name": "gulshear.ijob_clone_app_ramos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBElLanqz0CkzCEZlrCypt8M1-dRvEZxr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
